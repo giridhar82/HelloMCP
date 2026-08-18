@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/giridhar82-hellomcp-badge.png)](https://mseep.ai/app/giridhar82-hellomcp)
+
 # HelloMCP
 
 A Model Context Protocol (MCP) server and client that expose safe database tools for PostgreSQL/MySQL/Oracle. Includes:
